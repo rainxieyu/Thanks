@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>图片字幕生成器</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>图片字幕生成器</h1>
+        
+        <div class="file-section">
+            <label for="image-upload">选择文件</label>
+            <input type="file" id="image-upload" accept="image/*">
+            <span id="file-name"></span>
+        </div>
+        
+        <div class="settings-section">
+            <div class="setting-item">
+                <label for="subtitle-height">字幕高度(px):</label>
+                <input type="number" id="subtitle-height" value="40" min="10" max="200">
+            </div>
+            <div class="setting-item">
+                <label for="font-size">字体大小(px):</label>
+                <input type="number" id="font-size" value="20" min="5" max="100">
+            </div>
+            <div class="setting-item">
+                <label for="font-color">字体颜色:</label>
+                <input type="color" id="font-color" value="#ffffff">
+            </div>
+            <div class="setting-item">
+                <label for="outline-color">轮廓颜色:</label>
+                <input type="color" id="outline-color" value="#000000">
+            </div>
+        </div>
+        
+        <div class="text-section">
+            <textarea id="subtitle-text" placeholder="请输入字幕内容，每行一条"></textarea>
+        </div>
+        
+        <div class="button-section">
+            <button id="generate-btn">生成字幕图片</button>
+            <button id="save-btn">保存图片</button>
+        </div>
+        
+        <div class="preview-section">
+            <h2>预览效果</h2>
+            <div class="preview-container">
+                <canvas id="preview-canvas"></canvas>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
